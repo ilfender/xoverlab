@@ -1,0 +1,40 @@
+XoverLab – Informativa privacy
+Ultimo aggiornamento: 18 dicembre 2026
+
+XoverLab è un'app per regolare il processore audio (DSP) bit Ten dal telefono, tramite cavo USB oppure tramite un ponte Wi-Fi ESP32. Questa pagina spiega quali dati tratta l'app.
+
+Dati raccolti
+XoverLab non raccoglie dati personali. Non contiene pubblicità, statistiche d'uso, servizi di tracciamento o account.
+
+Dati salvati sul dispositivo
+Configurazioni del DSP, backup, preset, impostazioni dell'interfaccia e il registro tecnico (messaggi scambiati con il DSP) sono salvati solo sul tuo dispositivo. Puoi esportarli tu in un file; li cancelli disinstallando l'app o cancellandone i dati. Se hai attivato il backup di Android, il sistema può includerli nel backup del tuo account Google, secondo le impostazioni del telefono.
+
+Comunicazioni
+L'app comunica solo con il DSP collegato via USB e con il ponte ESP32 sulla sua rete Wi-Fi locale ("XoverLab", indirizzo 192.168.4.1). Non invia dati a server su Internet.
+
+Invio del registro
+Solo se lo scegli tu con il comando "Invia il registro", il registro tecnico viene inviato allo sviluppatore per correggere gli errori. Contiene i messaggi scambiati con il DSP, il numero di serie del DSP, il modello del telefono e la versione dell'app, ma nessun dato personale (nome, posizione, contatti). Viene conservato solo il tempo necessario a risolvere il problema e non viene ceduto a terzi.
+
+Minori
+L'app non è rivolta ai minori di 13 anni e non raccoglie consapevolmente dati che li riguardano.
+
+Marchi
+bit Ten è un marchio del rispettivo proprietario. XoverLab è un progetto indipendente: non è affiliato, approvato o supportato dal produttore del DSP.
+
+Contatti
+Per domande su questa informativa: xoverlab@outlook.com.
+
+XoverLab – Privacy policy
+XoverLab is an app to tune the bit Ten DSP from a phone, via USB cable or an ESP32 Wi-Fi bridge.
+
+No personal data is collected. No ads, analytics, tracking or accounts.
+
+DSP settings, backups, presets, interface preferences and the technical log are stored only on your device (and, if you enabled it, in your Android device backup). The app only talks to the DSP over USB and to the ESP32 bridge on its local Wi-Fi network (192.168.4.1); it does not send data to Internet servers.
+
+Only when you choose "Send log", the technical log (DSP messages, DSP serial number, phone model, app version; no personal data) is sent to the developer to fix bugs. It is kept only as long as needed and never shared with third parties.
+
+The app is not directed at children under 13.
+
+bit Ten is a trademark of its respective owner. XoverLab is an independent project, not affiliated with or endorsed by the DSP manufacturer.
+
+Contact: xoverlab@outlook.com.
